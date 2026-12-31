@@ -6,6 +6,11 @@
 (function () {
   'use strict';
 
+  setTimeout(function () {
+    var loader = document.getElementById('pageLoader');
+    if (loader) loader.classList.add('hidden');
+  }, 4000);
+
   /* ----------------------------------------------------------
      1. PAGE LOADER
      ---------------------------------------------------------- */
